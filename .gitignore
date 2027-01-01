@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output
+build/
+dist/
+coverage/
+
+# Local & environment files
+.env*
+!.env.example
+*.log
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Internal workspace artifacts, prompts, and scratch data (never publish)
+.aistudio/
+.aistudio/**
+public/assets/aistudio/
+metadata.json
+*.artifact.*
